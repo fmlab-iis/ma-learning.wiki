@@ -1,1 +1,1 @@
-Welcome to the ma-learning wiki!
+MA Learning
