@@ -21,7 +21,7 @@ MALL consists of the following 3 folders:
 | Src/experiment     | The experiment results presented in the thesis.  |
 | Src/enumeration |  The code to generate the enumeration results. |
 
-You can download the latest version of BULL from git:
+You can download the latest version of MALL from git:
 
 git clone https://github.com/fmlab-iis/ma-learning.git
 
@@ -44,43 +44,43 @@ The codes on git are ready to use. You can simply add the path of the directory 
 
 Open the Matlab
 
-1. For the result of Table1, type the following command in Matlab command line: 
+For the result of Table1, type the following command in Matlab command line: 
 ```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table1') 
 experiment
 ```
 
-1. For the result of Table2, type the following command in Matlab command line: 
+For the result of Table2, type the following command in Matlab command line: 
 ```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table2') 
 experiment
 ```
 
-1. For the result of Table3, type the following command in Matlab command line: 
+For the result of Table3, type the following command in Matlab command line: 
 ```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table3') 
 experiment
 ```
 
-1. For the result of Table4, type the following command in Matlab command line: 
+For the result of Table4, type the following command in Matlab command line: 
 ```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table4') 
 experiment
 ```
 
-1. For the result of Table5, type the following command in Matlab command line: 
+For the result of Table5, type the following command in Matlab command line: 
 ```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table5') 
 experiment
 ```
 
-1. For the result of Table6, type the following command in Matlab command line: 
+For the result of Table6, type the following command in Matlab command line: 
 ```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table6') 
 experiment
 ```
 
-1. For the result of Table7, type the following command in Matlab command line: 
+For the result of Table7, type the following command in Matlab command line: 
 ```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table7') 
 experiment
@@ -88,19 +88,19 @@ experiment
 
 #### Enumeration
 
-1. For the result of enumeration of Table 5, type the following command in Matlab command line: 
+For the result of enumeration of Table 5, type the following command in Matlab command line: 
 ```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table5') 
 os_oracle
 ```
 
-1. For the result of enumeration of Table 6, type the following command in Matlab command line: 
+For the result of enumeration of Table 6, type the following command in Matlab command line: 
 ```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table6') 
 mc_oracle
 ```
 
-1. For the result of enumeration of Table 7, type the following command in Matlab command line: 
+For the result of enumeration of Table 7, type the following command in Matlab command line: 
 ```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table7') 
 web_oracle
@@ -108,6 +108,11 @@ web_oracle
 
 <a name="Experiment" />
 ## Experiment Results
+
+Here are some experiment results and detail information of the tables.
+
+#### Table1
+
 
 
 
