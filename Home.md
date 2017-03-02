@@ -5,13 +5,13 @@ We apply a probably approximately correct learning algorithm for multiplicity au
 
 For more detail information, please see our thesis "[Quantitative Analysis using Multiplicity Automata Learning](http://docdro.id/Mv8YkmH)."
 
-1. <a href="#Download">Where to Download?</a>
-1. <a href="#Install">How to Install?</a>
-1. <a href="#Use">How to Use?</a>
-1. <a href="#Experiment">How to Run the Experiment Results?</a>
+1. <a href="#Download">Download</a>
+1. <a href="#Install">Prerequisite & Installation</a>
+1. <a href="#Use">Tutorial</a>
+1. <a href="#Experiment">Experiment Results</a>
 
 <a name="Download" />
-## Where to Download?
+## Download
 
 MALL consists of the following 3 folders:
 
@@ -26,67 +26,88 @@ You can download the latest version of BULL from git:
 git clone https://github.com/fmlab-iis/ma-learning.git
 
 <a name="Install" />
-## How to Install?
+## Prerequisite & Installation
 
 #### Prerequisites
 1. Installed Matlab 2016a with [Symbolic Math Toolbox](https://www.mathworks.com/help/symbolic/index.html).
-2. Perl 5.24.1
+1. Perl 5.24.1
 
 #### Installation
 The codes on git are ready to use. You can simply add the path of the directory in the Matlab command window.
 
 <a name="Use" />
-## How to Use?
+## Tutorial
 
-#### Prerequisites
+#### Main
 
 #### Experiment
 
 Open the Matlab
 
 1. For the result of Table1, type the following command in Matlab command line: 
-```java
+```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table1') 
 experiment
 ```
 
-2. For the result of Table2, type the following command in Matlab command line: 
+1. For the result of Table2, type the following command in Matlab command line: 
+```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table2') 
 experiment
+```
 
-3. For the result of Table3, type the following command in Matlab command line: 
+1. For the result of Table3, type the following command in Matlab command line: 
+```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table3') 
 experiment
+```
 
-4. For the result of Table4, type the following command in Matlab command line: 
+1. For the result of Table4, type the following command in Matlab command line: 
+```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table4') 
 experiment
+```
 
-5. For the result of Table5, type the following command in Matlab command line: 
+1. For the result of Table5, type the following command in Matlab command line: 
+```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table5') 
 experiment
+```
 
-6. For the result of Table6, type the following command in Matlab command line: 
+1. For the result of Table6, type the following command in Matlab command line: 
+```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table6') 
 experiment
+```
 
-7. For the result of Table7, type the following command in Matlab command line: 
+1. For the result of Table7, type the following command in Matlab command line: 
+```c++
 cd('/home/wenchi/Desktop/Artifact Evaluation/Table7') 
 experiment
+```
 
 #### Enumeration
 
-1. For the result of enumeration of Table 5, type the following command in Matlab command line: cd('/home/wenchi/Desktop/Artifact Evaluation/Table5') 
+1. For the result of enumeration of Table 5, type the following command in Matlab command line: 
+```c++
+cd('/home/wenchi/Desktop/Artifact Evaluation/Table5') 
 os_oracle
+```
 
-2. For the result of enumeration of Table 6, type the following command in Matlab command line: cd('/home/wenchi/Desktop/Artifact Evaluation/Table6') 
+1. For the result of enumeration of Table 6, type the following command in Matlab command line: 
+```c++
+cd('/home/wenchi/Desktop/Artifact Evaluation/Table6') 
 mc_oracle
+```
 
-3. For the result of enumeration of Table 7, type the following command in Matlab command line: cd('/home/wenchi/Desktop/Artifact Evaluation/Table7') 
+1. For the result of enumeration of Table 7, type the following command in Matlab command line: 
+```c++
+cd('/home/wenchi/Desktop/Artifact Evaluation/Table7') 
 web_oracle
+```
 
-<a name="Use" />
-## How to Use?
+<a name="Experiment" />
+## Experiment Results
 
 
 
