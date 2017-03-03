@@ -42,13 +42,36 @@ SRC means the path where you clone MALL.
 
 ### Main
 
+#### Description
 The core function of this learning algorithm is the "order_comp"
+This function is used in the learning of the target teacher.
 The function is comprised of the following formation:
 
 ```c++
-[timeout, time_each, state, counter_mem, mem,eq_mem] = order_comp( order, distri, probability )
+[timeout, time_each, state, counter_mem, mem,eq_mem] = 
+order_comp( order, distri, probability )
 ```
 
+#### Input Description
+*order: This argument only valid in the Calculator experiment. It can decide the order of the calculator. When order = 1, the calculator keeps the nature order. On the contrary, if order = 1, the order of alphabet is scattered.
+
+*distri: This argument decides the distribution of the equivalence queries. When distri = 0, the equivalence queries will generate the test membership queries in Monkey distribution. When distri = 1, it will be the uniform distribution. When distri = 2, it will be the fixed length distribution.
+
+*probability: This argument is to decide the stop probability of different distributions. When distri = 0, this argument means the stop probability of Monkey distribution. When distri = 1 and 2, this argument means the equivalence queries' maximum length and fixed length.
+
+#### Output Description
+
+*timeout: This output whether the algorithm stops because of the timeout.
+
+*time_each: This output the total time of the learning algorithm for one time.
+
+*state: This output the iteration number.
+
+*counter_mem: This output the number of membership queries when finding counter examples.
+
+*mem: This output the number of membership queries besides from counter_mem.
+
+*eq_mem: This output the number of membership queries while checking the equivalence queries.
 
 
 ### Experiment
