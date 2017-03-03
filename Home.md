@@ -112,7 +112,32 @@ web_oracle
 Here are some experiment results and detail information of the tables.
 
 #### Table1
-The following table is the experiment result of
+The following table is the experiment result of prediction of the Calculator experiment.
+
 [[image/1.png]]
 
+#### Table2
+The following table is the experiment result of the Calculator experiment.
+
+[[image/2.png]]
+
+#### Table3
+The following table is the experiment result of different distribution in the Calculator experiment.
+
+[[image/3.png]]
+
+#### Table4
+The following table is the experiment result of Calculator experiment with different alphabet symbol size.
+
+[[image/4.png]]
+
+#### Table5
+The following table is the Operating System Scheduling experiment.
+
+[[image/5.png]]
+
+#### Table6
+The following table is the   experiment.
+
+[[image/6.png]]
 
