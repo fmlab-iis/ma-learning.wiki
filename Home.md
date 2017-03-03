@@ -42,15 +42,14 @@ SRC means the path where you clone MALL.
 
 ### Main
 
-#### Description
-The core function of this learning algorithm is the "order_comp"
-This function is used in the learning of the target teacher.
-The function is comprised of the following formation:
-
 ```c++
 [timeout, time_each, state, counter_mem, mem,eq_mem] = 
 order_comp( order, distri, probability )
 ```
+
+#### Description
+The core function of this learning algorithm is the "order_comp"
+This function is used in the learning of the target teacher.
 
 #### Input Description
 *order: This argument only valid in the Calculator experiment. It can decide the order of the calculator. When order = 1, the calculator keeps the nature order. On the contrary, if order = 1, the order of alphabet is scattered.
@@ -73,6 +72,38 @@ order_comp( order, distri, probability )
 
 *eq_mem: This output the number of membership queries while checking the equivalence queries.
 
+#### Changing the experiments
+
+There is an argument in "order_comp" called fun, which is in line 52 of the function. The different value of fun means different experiment.
+*fun = 0: The oracle is a randomly generate matrix. 
+
+*fun = 1: The oracle is the web experiment. 
+
+*fun = 2: The oracle is the Calculator experiment. 
+
+*fun = 3: The oracle is the Missionary & Cannibals experiment. 
+
+*fun = 5: The oracle is the OS Scheduling experiment. 
+
+#### Setting time out.
+
+In line 13, there is an argument called "time_out_range", which can decide the time out value in seconds. The default value of this is set to 900 seconds.
+
+```c++
+[average,max_value] = test(cat_num,order)
+```
+
+#### Description
+This function is used to analyze the learned model of MA which can predict the average value and max value of the certain length.
+
+#### Input Description
+*cat_num: This input can decide the length that you want to predict.
+
+#### Output Description
+
+*average: This output the average value of the certain length.
+
+*max_value: This output the maximum value of the certain length.
 
 ### Experiment
 
