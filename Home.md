@@ -38,6 +38,8 @@ The codes on git are ready to use. You can simply add the path of the directory 
 <a name="Use" />
 ## Tutorial
 
+SRC means the path where you clone MALL.
+
 #### Main
 
 #### Experiment
@@ -46,43 +48,43 @@ Open the Matlab
 
 For the result of Table1, type the following command in Matlab command line: 
 ```c++
-cd('/home/wenchi/Desktop/Artifact Evaluation/Table1') 
+cd('SRC/experiment/Table1') 
 experiment
 ```
 
 For the result of Table2, type the following command in Matlab command line: 
 ```c++
-cd('/home/wenchi/Desktop/Artifact Evaluation/Table2') 
+cd('SRC/experiment/Table2') 
 experiment
 ```
 
 For the result of Table3, type the following command in Matlab command line: 
 ```c++
-cd('/home/wenchi/Desktop/Artifact Evaluation/Table3') 
+cd('SRC/experiment/Table3') 
 experiment
 ```
 
 For the result of Table4, type the following command in Matlab command line: 
 ```c++
-cd('/home/wenchi/Desktop/Artifact Evaluation/Table4') 
+cd('SRC/experiment/Table4') 
 experiment
 ```
 
 For the result of Table5, type the following command in Matlab command line: 
 ```c++
-cd('/home/wenchi/Desktop/Artifact Evaluation/Table5') 
+cd('SRC/experiment/Table5') 
 experiment
 ```
 
 For the result of Table6, type the following command in Matlab command line: 
 ```c++
-cd('/home/wenchi/Desktop/Artifact Evaluation/Table6') 
+cd('SRC/experiment/Table6') 
 experiment
 ```
 
 For the result of Table7, type the following command in Matlab command line: 
 ```c++
-cd('/home/wenchi/Desktop/Artifact Evaluation/Table7') 
+cd('SRC/experiment/Table7') 
 experiment
 ```
 
@@ -90,19 +92,19 @@ experiment
 
 For the result of enumeration of Table 5, type the following command in Matlab command line: 
 ```c++
-cd('/home/wenchi/Desktop/Artifact Evaluation/Table5') 
+cd('SRC/enumeration/Table5') 
 os_oracle
 ```
 
 For the result of enumeration of Table 6, type the following command in Matlab command line: 
 ```c++
-cd('/home/wenchi/Desktop/Artifact Evaluation/Table6') 
+cd('SRC/enumeration/Table6') 
 mc_oracle
 ```
 
 For the result of enumeration of Table 7, type the following command in Matlab command line: 
 ```c++
-cd('/home/wenchi/Desktop/Artifact Evaluation/Table7') 
+cd('SRC/enumeration/Table7') 
 web_oracle
 ```
 
