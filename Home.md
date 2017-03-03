@@ -17,9 +17,9 @@ MALL consists of the following 3 folders:
 
 | Folder        | Description           |
 | ------------- |---------------------|
-| Src/main           | The core library code in Matlab |
-| Src/experiment     | The experiment results presented in the thesis.  |
-| Src/enumeration |  The code to generate the enumeration results. |
+| SRC/main           | The core library code in Matlab |
+| SRC/experiment     | The experiment results presented in the thesis.  |
+| SRC/enumeration |  The code to generate the enumeration results. |
 
 You can download the latest version of MALL from git:
 
