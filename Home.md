@@ -137,7 +137,11 @@ The following table is the Operating System Scheduling experiment.
 [[image/5.png]]
 
 #### Table6
-The following table is the   experiment.
+The following table is the Ｍissionary & Cannibals experiment.
 
 [[image/6.png]]
 
+#### Table7
+The following table is the Amount of Data Transmission in a Website experiment.
+
+[[image/7.png]]
