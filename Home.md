@@ -40,7 +40,7 @@ The codes on git are ready to use. You can simply add the path of the directory 
 
 SRC means the path where you clone MALL.
 
-### Main
+### main/order_comp
 
 ```c++
 [timeout, time_each, state, counter_mem, mem,eq_mem] = 
@@ -88,6 +88,8 @@ There is an argument in "order_comp" called fun, which is in line 52 of the func
 #### Setting time out.
 
 In line 13, there is an argument called "time_out_range", which can decide the time out value in seconds. The default value of this is set to 900 seconds.
+
+### main/test
 
 ```c++
 [average,max_value] = test(cat_num,order)
