@@ -40,9 +40,18 @@ The codes on git are ready to use. You can simply add the path of the directory 
 
 SRC means the path where you clone MALL.
 
-#### Main
+### Main
 
-#### Experiment
+The core function of this learning algorithm is the "order_comp"
+The function is comprised of the following formation:
+
+```c++
+[timeout, time_each, state, counter_mem, mem,eq_mem] = order_comp( order, distri, probability )
+```
+
+
+
+### Experiment
 
 Open the Matlab
 
@@ -88,7 +97,7 @@ cd('SRC/experiment/Table7')
 experiment
 ```
 
-#### Enumeration
+### Enumeration
 
 For the result of enumeration of Table 5, type the following command in Matlab command line: 
 ```c++
