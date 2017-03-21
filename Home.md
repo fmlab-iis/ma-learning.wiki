@@ -11,6 +11,7 @@ For more detail information, please see our thesis "[Quantitative Analysis using
 1. <a href="#Experiment">Experiment Results</a>
 
 <a name="Download" />
+
 ## Download
 
 MALL consists of the following 3 folders:
@@ -26,6 +27,7 @@ You can download the latest version of MALL from git:
 git clone https://github.com/fmlab-iis/ma-learning.git
 
 <a name="Install" />
+
 ## Prerequisite & Installation
 
 #### Prerequisites
